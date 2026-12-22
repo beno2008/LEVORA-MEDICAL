@@ -1,0 +1,4 @@
+da3b3bb15ca86a89a09a42a4cfcf2c88c6e021299da8526653b673fdbef85b36  /mnt/data/levora-phase1.html
+da3b3bb15ca86a89a09a42a4cfcf2c88c6e021299da8526653b673fdbef85b36  /mnt/data/levora-phase1-backup-2026-12-22.html
+9618b1b1458b8a0bfa54339b0a8c3354f692edee71e6eb547255bc2c7459043e  /mnt/data/levora-phase1-project.zip
+00cf16f018c98a7165c09b6074eee105d8a8a0ef8a8967b053d8bbf830d61868  /mnt/data/levora-phase1-pwa.zip
