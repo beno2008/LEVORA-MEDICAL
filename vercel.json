@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/pwa/index.html" },
+    { "source": "/index.html", "destination": "/pwa/index.html" },
+    { "source": "/manifest.json", "destination": "/pwa/manifest.json" },
+    { "source": "/sw.js", "destination": "/pwa/sw.js" },
+    { "source": "/icon-192.png", "destination": "/pwa/icon-192.png" },
+    { "source": "/icon-512.png", "destination": "/pwa/icon-512.png" },
+    { "source": "/icon-maskable-512.png", "destination": "/pwa/icon-maskable-512.png" }
+  ]
+}

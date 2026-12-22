@@ -1,0 +1,12 @@
+LEVORA MEDICAL — Phase 1 AI Repair + Academic Question Quality
+Date: 22 Dec 2026
+
+This package contains the complete updated existing project, deployable PWA/backend, rollback and updated backups, tests, deployment instructions, academic-quality contract, changelog, and checksums.
+
+Phase boundary:
+- Phase 1 AI generation repair: included.
+- Academic quality hardening of the existing generator: included.
+- Advanced Quiz System / Phase 2: NOT included.
+- Persistent Levora data model: unchanged (v3).
+- XP/scoring/history/navigation: unchanged.
+- API credentials: server environment only; no frontend credential included.

@@ -1,0 +1,88 @@
+LEVORA MEDICAL — FINAL LOCAL VERIFICATION
+Date: 2026-12-22
+Main application script identical between levora.html and pwa/index.html: PASS
+JavaScript syntax: levora.html PASS; pwa/index.html PASS; api/levora-ai.js PASS
+
+PASS xp884 pending kept
+PASS legacy quiz linked to lecture
+PASS lecture page renders
+PASS search finds
+PASS objectives extracted
+PASS terms deduped
+PASS objective toggle
+PASS quiz generated from lecture page
+PASS quiz renders on lecture view
+PASS quiz saved with bank
+PASS mini on phy3 awards once (no dup w/ 3 prior keys? new key)
+PASS same quiz kind not rewarded twice
+PASS lecture page shows quiz history
+PASS open old quiz
+PASS claim pending once -> level
+PASS claim twice blocked
+PASS doneL needs confirm then completes +50
+PASS export full json
+PASS export includes backups
+PASS import valid
+PASS import applied after confirm
+PASS reopen: data persists
+PASS ocr ok
+PASS home/subj/save/hist/boss render
+=== ARTIFACT PROVIDER SIMULATION ===
+PASS Mini Quiz exact 10
+PASS Hard Mode exact 20
+PASS Review exact 10
+PASS Boss Normal exact 20
+PASS Boss Hard exact 30
+PASS Boss Legendary exact 40
+PASS generation alone does not change XP/transactions
+PASS all generated questions validate
+PASS Artifact keeps sample.json and uses text fallback on failure
+provider calls {"seq":130,"jsonCalls":130,"textCalls":130,"fetchCalls":0}
+=== STANDALONE PROVIDER SIMULATION ===
+PASS Mini Quiz exact 10
+PASS Hard Mode exact 20
+PASS Review exact 10
+PASS Boss Normal exact 20
+PASS Boss Hard exact 30
+PASS Boss Legendary exact 40
+PASS generation alone does not change XP/transactions
+PASS all generated questions validate
+PASS Standalone uses secure same-origin backend only
+provider calls {"seq":130,"jsonCalls":0,"textCalls":0,"fetchCalls":130}
+PASS backend returns parsed questions
+PASS backend sends credential server-side only
+PASS backend uses current API version
+PASS backend requests JSON-schema structured output
+PASS backend defaults to Sonnet 5.6
+PASS cross-origin request rejected
+PASS missing API key fails closed with useful message
+PASS pre-Phase-1 state loads unchanged in Phase-1 build
+PASS persistent schema remains v3
+PASS custom XP/quiz/boss/achievement/lecture text preserved
+PASS new build accepts preserved save as valid
+PASS existing mode mapping: Mini -> Medium
+PASS existing mode mapping: Review -> Medium
+PASS existing mode mapping: Hard -> Hard
+PASS existing Boss Normal -> Medium
+PASS existing Boss Hard -> Hard
+PASS existing Boss Legendary -> Expert
+PASS Easy blueprint covers all five cognitive domains
+PASS Medium blueprint covers all five cognitive domains
+PASS Hard blueprint covers all five cognitive domains
+PASS Expert blueprint covers all five cognitive domains
+PASS prompt grounds every answer in lecture excerpt
+PASS cognitive targets include operational definitions
+PASS prompt requires plausible challenging distractors
+PASS prompt forbids repeated facts
+PASS prompt supports scenario/clinical-style questions only when grounded
+PASS Hard difficulty is cognitive rather than confusing wording
+PASS prompt requires one unambiguous correct answer
+PASS prompt requires explanations for every incorrect option
+PASS prompt preserves scientific accuracy and clarity
+PASS normalizer accepts structurally valid explained question
+PASS normalizer rejects questions missing explanations
+
+TOTAL PASS CHECKS: 74
+TOTAL FAIL CHECKS: 0
+Frontend/backend secret-pattern scan: PASS (no sk-/sk-ant style credential found in shipped runtime files)
+Live paid-provider calls: NOT RUN (requires user deployment/API credential approval)
